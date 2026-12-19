@@ -1,0 +1,2 @@
+1.0.4 2026-12-19
+  - Restore microvolt EEG amplitudes across all 125 BDF recordings by scaling physical min/max header ranges by 256x (correcting a 1/256 loader scaling factor in versions 1.0.0-1.0.3); raw integer samples and event tables unchanged.
