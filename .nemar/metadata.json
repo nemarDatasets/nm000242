@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Visual imagery EEG dataset from Gao et al 2026",
-  "description": "This dataset contains 32-channel EEG recorded from 22 healthy participants performing visual imagery of ten cued items: animals (dog, bird, fish), geometric figures (pentagram, square, circle), and objects (scissor, watch, cup, chair). Each participant completed up to two sessions of three runs, giving 16,800 trials in total. It is intended for developing visual imagery-based brain-computer interfaces and is distributed in BIDS format with HED event annotations.",
-  "methods_description": "EEG was recorded at 1000 Hz with a Neuracle NeuSenW32 system using 32 Ag/AgCl electrodes placed according to the standard 10-05 montage, with CPz as reference and AFz as ground. Participants imagined image-cued stimuli in 4 s trials across 2 sessions of 3 runs each. Benchmarking used EEGNet and CSP+KNN classifiers with 5-30 Hz bandpass filtering.",
+  "description": "A 32-channel EEG dataset of visual imagery recorded from 22 healthy participants across one or two sessions. Participants imagined ten cued items from three categories: animals, geometric figures, and everyday objects. The dataset contains 16,800 trials and is intended for developing and benchmarking visual imagery-based brain-computer interfaces and human-machine interaction.",
+  "methods_description": "EEG was recorded with a Neuracle NeuSenW32 system (32 Ag/AgCl electrodes, standard 10-05 montage, reference CPz, ground AFz) at 1000 Hz. Each trial lasted 4 s, with image cues followed by visual imagery of one of ten classes. Each session had 3 runs of 400 trials in total. Baseline decoding used EEGNet and CSP+KNN on 5-30 Hz band-passed data.",
   "license": "CC-BY-NC-ND-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -41,17 +41,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Imagery, Psychotherapy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019018"
+      "term": "mental imagery"
     },
     {
       "term": "human-machine interaction"
+    },
+    {
+      "term": "healthy participants"
     }
   ],
   "related_identifiers": [
@@ -92,7 +88,7 @@
     "eeg"
   ],
   "sizes": [
-    "75.41 GB (273 files)"
+    "107 GB (398 files)"
   ],
   "formats": [
     ".bdf",
@@ -103,5 +99,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "992f3dd895a673a3b8a67f62e057423257cf4141c2fa2638c833e5d7738a5880"
+  "source_hash": "a1b6fe219ff85d4afbb02bc830a9ef7f438d11d14d7e78dc38733a41ff7c4d2a"
 }
